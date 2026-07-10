@@ -2,7 +2,6 @@
 layout: about
 title: About / 关于
 permalink: /
-nav: false
 subtitle: Academic Homepage · 个人学术主页
 
 selected_papers: false
