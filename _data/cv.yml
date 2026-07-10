@@ -1,0 +1,11 @@
+cv:
+  name: Jia Tang / 唐嘉
+  label: Academic Profile / 学术主页
+  image: ""
+  summary: Academic background and research experience will be added here. 学术背景与研究经历将在此更新。
+
+  social_networks:
+    - network: GitHub
+      username: JiaTang-cs
+
+  sections: {}
