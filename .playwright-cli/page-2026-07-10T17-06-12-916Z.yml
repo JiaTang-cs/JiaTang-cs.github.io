@@ -1,0 +1,67 @@
+- generic [ref=f6e1]:
+  - banner:
+    - navigation [ref=f6e2]:
+      - generic [ref=f6e3]:
+        - button "Toggle navigation" [expanded] [active] [ref=f6e4]
+        - list [ref=f6e40]:
+          - listitem [ref=f6e41]:
+            - link "About / 关于 (current)" [ref=f6e42] [cursor=pointer]:
+              - /url: /
+              - text: About / 关于
+              - generic [ref=f6e43]: (current)
+          - listitem [ref=f6e44]:
+            - link "Publications / 论文" [ref=f6e45] [cursor=pointer]:
+              - /url: /publications/
+          - listitem [ref=f6e46]:
+            - link "Projects / 项目" [ref=f6e47] [cursor=pointer]:
+              - /url: /projects/
+          - listitem [ref=f6e48]:
+            - link "CV / 简历" [ref=f6e49] [cursor=pointer]:
+              - /url: /cv/
+          - listitem [ref=f6e50]:
+            - button "Open search" [ref=f6e51] [cursor=pointer]:
+              - generic [ref=f6e52]: ctrl k
+          - listitem [ref=f6e54]:
+            - button "Change color theme" [ref=f6e55] [cursor=pointer]:  
+    - progressbar [ref=f6e9]
+  - main [ref=f6e10]:
+    - generic [ref=f6e11]:
+      - generic [ref=f6e12]:
+        - heading "Jia Tang | 唐嘉" [level=1] [ref=f6e13]
+        - paragraph [ref=f6e14]: Academic Homepage · 个人学术主页
+      - article [ref=f6e15]:
+        - generic [ref=f6e16]:
+          - heading "Welcome" [level=2] [ref=f6e17]
+          - paragraph [ref=f6e18]:
+            - text: I am
+            - strong [ref=f6e19]: Jia Tang (唐嘉)
+            - text: . This website is the home for my academic profile, publications, research projects, and curriculum vitae. Detailed information about my affiliation, education, research interests, and experience will be added soon.
+          - heading "欢迎" [level=2] [ref=f6e20]
+          - paragraph [ref=f6e21]:
+            - text: 我是
+            - strong [ref=f6e22]: 唐嘉（Jia Tang）
+            - text: 。本网站用于展示我的学术简介、研究论文、科研项目和个人简历。所属单位、教育背景、研究方向与科研经历等详细信息将陆续更新。
+          - paragraph [ref=f6e23]:
+            - text: You can currently find me on
+            - link "GitHub" [ref=f6e24] [cursor=pointer]:
+              - /url: https://github.com/JiaTang-cs
+            - text: . Other academic and contact links will be added after they are confirmed.
+          - paragraph [ref=f6e25]:
+            - text: 目前可以通过
+            - link "GitHub" [ref=f6e26] [cursor=pointer]:
+              - /url: https://github.com/JiaTang-cs
+            - text: 了解我的公开项目。其他学术主页与联系方式将在确认后补充。
+        - link "Github username" [ref=f6e29] [cursor=pointer]:
+          - /url: https://github.com/JiaTang-cs
+  - contentinfo [ref=f6e31]:
+    - generic [ref=f6e32]:
+      - text: © Copyright 2026 Jia Tang. Powered by
+      - link "Jekyll" [ref=f6e33] [cursor=pointer]:
+        - /url: https://jekyllrb.com/
+      - text: with
+      - link "al-folio" [ref=f6e34] [cursor=pointer]:
+        - /url: https://github.com/alshedivat/al-folio
+      - text: theme. Hosted by
+      - link "GitHub Pages" [ref=f6e35] [cursor=pointer]:
+        - /url: https://pages.github.com/
+      - text: ". Last updated: July 10, 2026."
